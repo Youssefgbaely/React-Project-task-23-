@@ -1,0 +1,43 @@
+.main .header {
+    position: relative;
+    top: 150px;
+
+}
+
+.main .header h1 {
+    font-size: 100px;
+    color: white;
+}
+
+.main .header p {
+    font-size: 22px;
+    color: white;
+    width: 35%;
+    padding-block: 30px;
+}
+
+.main .header button {
+    padding-block: 20px;
+    padding-inline: 40px;
+    color: white;
+    background-color: #24d9ea;
+    border: 1px solid #24d9ea;
+    border-radius: 10px;
+    font-size: 18px;
+    margin-bottom: 250px;
+}
+
+
+
+@media(max-width: 767px) {
+    .main .header h1 {
+        font-size: 50px;
+    }
+
+    .main .header p {
+        font-size: 18px;
+        width: 50%;
+    }
+
+
+}

@@ -1,0 +1,16 @@
+.blog{
+    background-color: #e9f2fa;
+    padding-inline: 150px;
+    padding-bottom: 50px;
+}
+
+@media (max-width: 991px){
+    .blog{
+        padding-inline: 100px;
+    }
+}
+@media (max-width: 767px){
+    .blog{
+        padding-inline: 50px;
+    }
+}

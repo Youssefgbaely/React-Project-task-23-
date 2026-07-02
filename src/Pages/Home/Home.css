@@ -1,0 +1,16 @@
+.home{
+    background-image: url(.././public/body-background.jpeg);
+    min-height: 100vh; 
+    background-position: center center;
+    padding-inline: 150px;
+}
+
+@media(max-width: 991px){
+    .home{
+        background-size: cover;
+        background-position: center top;
+        background-repeat: no-repeat;
+        padding-inline: 50px;
+    }
+}
+

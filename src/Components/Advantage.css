@@ -1,0 +1,103 @@
+.news {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.news .new {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    /* width: calc((100% - 60px ) / 3); */
+}
+
+.news .new h4 {
+    font-size: 30px;
+    font-weight: 400;
+}
+
+p {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.news .new p {
+    color: #478ac9;
+}
+
+.news .extraNew {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.news .extraNew p {
+    color: #478ac9;
+}
+
+.news .socialMedia {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.news .socialMedia h4 {
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.news .socialMedia p {
+    color: #999999;
+    cursor: auto;
+}
+
+.news .socialMedia form {
+    display: flex;
+    gap: 20px;
+}
+
+.news .socialMedia form input {
+    padding: 10px;
+    border: solid 1px #f2f2f2;
+    border-radius: 15px;
+    background-color: #f2f2f2;
+    color: #111111;
+}
+
+.news .socialMedia form button {
+    padding: 10px 30px;
+    border: solid 1px #478ac9;
+    background-color: #478ac9;
+    color: white;
+}
+
+.news .socialMedia .icons {
+    display: flex;
+    justify-content: space-between;
+    gap: 1px;
+}
+
+
+
+@media (max-width: 991px) {
+    .news {
+        gap: 60px;
+    }
+}
+
+@media (max-width: 424px) {
+    .news .socialMedia form {
+        gap: 10px;
+    }
+
+    .news .socialMedia form button {
+        padding: 10px 10px;
+    }
+
+    .news .socialMedia form input {
+        padding: 4px;
+    }
+
+}

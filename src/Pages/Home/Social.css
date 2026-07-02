@@ -1,0 +1,22 @@
+.social{
+    background-color: white;
+    padding-inline: 150px;
+    padding-bottom: 50px;
+    padding-top: 60px;
+}
+
+@media (max-width: 991px){
+    .social{
+        padding-inline: 100px;
+    }
+}
+@media (max-width: 767px){
+    .social{
+        padding-inline: 50px;
+    }
+}
+@media (max-width: 424px){
+    .social{
+        padding-inline: 10px;
+    }
+}

@@ -1,0 +1,19 @@
+.desc {
+    background-image: url(.././public/offer.jpeg);
+    min-height: 600px;
+    background-position: center center;
+    padding-inline: 150px;
+    background-size: cover;
+}
+
+@media (max-width: 991px) {
+    .desc {
+        padding-inline: 100px;
+    }
+}
+
+@media (max-width: 767px) {
+    .desc {
+        padding-inline: 50px;
+    }
+}
